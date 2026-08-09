@@ -27,3 +27,13 @@ func Example() {
 	}
 }
 ```
+
+## License
+
+This package is derived from the `container/list` package of the Go standard
+library, Copyright 2009 The Go Authors, which is distributed under a BSD-style
+license. The original license text is included in [go-LICENSE](go-LICENSE) and
+must be retained in redistributions.
+
+Modifications and the rest of this project are Copyright (c) 2026 Genki Sugawara
+and released under the BSD 3-Clause License; see [LICENSE](LICENSE).

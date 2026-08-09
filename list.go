@@ -1,6 +1,11 @@
 // Copyright 2009 The Go Authors. All rights reserved.
 // Use of this source code is governed by a BSD-style
-// license that can be found in the LICENSE file.
+// license that can be found in the go-LICENSE file.
+//
+// This file was forked from Go's container/list package and has been
+// modified to support generics.
+// Modifications copyright 2026 Genki Sugawara, released under the
+// BSD-style license that can be found in the LICENSE file.
 
 // Package list implements a doubly linked list.
 //
