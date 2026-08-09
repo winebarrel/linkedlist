@@ -6,13 +6,14 @@ This is a fork of [container/list](https://pkg.go.dev/container/list) that suppo
 
 ```go
 import (
-	"container/list"
 	"fmt"
+
+	"github.com/winebarrel/linkedlist"
 )
 
-func main() {
+func Example() {
 	// Create a new list and put some numbers in it.
-	l := list.New[int]()
+	l := linkedlist.New[int]()
 	e4 := l.PushBack(4)
 	e1 := l.PushFront(1)
 	l.InsertBefore(3, e4)
