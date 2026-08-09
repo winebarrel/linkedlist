@@ -2,16 +2,17 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-package list_test
+package linkedlist_test
 
 import (
-	"container/list"
 	"fmt"
+
+	"github.com/winebarrel/linkedlist"
 )
 
 func Example() {
 	// Create a new list and put some numbers in it.
-	l := list.New()
+	l := linkedlist.New[int]()
 	e4 := l.PushBack(4)
 	e1 := l.PushFront(1)
 	l.InsertBefore(3, e4)
