@@ -1,3 +1,11 @@
+This project is derived from the container/list package of the Go standard
+library, Copyright 2009 The Go Authors. That code remains subject to the
+BSD-style license reproduced in the accompanying go-LICENSE file.
+
+The terms below apply to the modifications and to the rest of this project.
+
+----------------------------------------------------------------------
+
 BSD 3-Clause License
 
 Copyright (c) 2026, Genki Sugawara
