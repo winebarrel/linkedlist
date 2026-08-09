@@ -1,5 +1,7 @@
 # linkedlist
 
+[![GitHub Tag](https://img.shields.io/github/v/tag/winebarrel/linkedlist.svg)](https://pkg.go.dev/github.com/winebarrel/linkedlist?tab=versions)
+[![Go Reference](https://pkg.go.dev/badge/github.com/winebarrel/linkedlist.svg)](https://pkg.go.dev/github.com/winebarrel/linkedlist)
 [![CI](https://github.com/winebarrel/linkedlist/actions/workflows/ci.yml/badge.svg)](https://github.com/winebarrel/linkedlist/actions/workflows/ci.yml)
 
 This is a fork of [container/list](https://pkg.go.dev/container/list) that supports generics.
